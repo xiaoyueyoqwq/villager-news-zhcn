@@ -33,7 +33,7 @@
 ## 从源码构建
 
 ```bash
-zip -qr VillagerNews_SimplifiedChinese.mcpack . -x ".git/*" "README.md" "LICENSE"
+zip -q VillagerNews_SimplifiedChinese_$(grep -o '"version": \[[^]]*\]' manifest.json | grep -o '[0-9.]*' | tr -d ' ').mcpack manifest.json pack_icon.png texts/zh_CN.lang
 ```
 
 ## 翻译说明
