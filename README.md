@@ -2,7 +2,7 @@
 
 [![License](https://img.shields.io/badge/license-CC%20BY--NC--SA%204.0-lightgrey)](LICENSE)
 
-为 Minecraft 基岩版官方扩展 **Villager News Add-On**（Oreville Studios × Element Animation）制作的简体中文字幕资源包。
+为 Minecraft 基岩版官方扩展 **Villager News Add-On**（Oreville Studios × Element Animation）制作的中文字幕资源包，简体中文与繁體中文双语。
 
 村民不再只会 "Hmmmm"——现在他们会用中文跟你播报新闻、吐槽你的操作、接受采访。本包覆盖该扩展的**全部 3717 条文本**：
 
@@ -19,7 +19,7 @@
 
 - Minecraft 基岩版（Windows 10/11、手机、主机均可）
 - 已在 Marketplace 购买并安装 **Villager News Add-On**
-- 游戏语言设置为**简体中文**
+- 游戏语言设置为**简体中文**或**繁體中文**（两种语言各自生效）
 
 **步骤**
 
